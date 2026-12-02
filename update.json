@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "6.24",
-  "apkUrl": "https://github.com/isaitduran8-star/GitHub.managerProCompany/releases/download/6.24/GitHubManagerPro-6.24.apk",
-  "sha256": "bcd93a2b0280f6c883e3e705a468619bec12f6c8479ddb1dbcd43e5f46b83558",
-  "notes": "Ahora se puede editar el nombre del repositorio desde Editar ajustes, además de la descripción, privacidad y archivado. También se añadieron la carga de todos los lanzamientos y la descarga del código fuente junto con los assets de los lanzamientos."
+  "versionCode": 76,
+  "versionName": "6.25",
+  "apkUrl": "https://github.com/isaitduran8-star/GitHub.managerProCompany/releases/download/6.25/GitHubManagerPro-6.25.apk",
+  "sha256": "77741e982e7e039c857f576ba4dba41fb26423b2a1fceebcded37b50f41b50eb",
+  "notes": "Las descargas de archivos, artefactos de GitHub Actions, código fuente y repositorios completos con assets de lanzamientos continúan en segundo plano mediante un servicio con notificación de progreso. El ZIP completo incluye el código de la rama predeterminada, un índice de lanzamientos y sus assets; no incluye el historial Git ni otras ramas. En Android 13 o posterior, permite las notificaciones para ver el progreso."
 }
