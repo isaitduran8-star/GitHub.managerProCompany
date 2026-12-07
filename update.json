@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "6.25",
-  "apkUrl": "https://github.com/isaitduran8-star/GitHub.managerProCompany/releases/download/6.25/GitHubManagerPro-6.25.apk",
-  "sha256": "77741e982e7e039c857f576ba4dba41fb26423b2a1fceebcded37b50f41b50eb",
-  "notes": "Las descargas de archivos, artefactos de GitHub Actions, código fuente y repositorios completos con assets de lanzamientos continúan en segundo plano mediante un servicio con notificación de progreso. El ZIP completo incluye el código de la rama predeterminada, un índice de lanzamientos y sus assets; no incluye el historial Git ni otras ramas. En Android 13 o posterior, permite las notificaciones para ver el progreso."
+  "versionCode": 77,
+  "versionName": "6.26",
+  "apkUrl": "https://github.com/isaitduran8-star/GitHub.managerProCompany/releases/download/6.26/GitHubManagerPro-6.26.apk",
+  "sha256": "a3e4add310430516a8690f8ed35cbc033634aa31968a906bce72e1c0a522477b",
+  "notes": "Asistente de compilación en la nube: detecta workflows manuales, revisa archivos YAML en la rama principal y busca workflows en otras ramas para explicar por qué no aparecen; permite elegir workflow, rama e inputs, iniciar la ejecución y consultar compilaciones recientes. Requiere workflow_dispatch en la rama predeterminada, GitHub Actions habilitado y permisos adecuados del token; no crea ni modifica workflows. El límite para subir archivos adjuntos a lanzamientos sube de 100 a 500 MB con carga en streaming."
 }
