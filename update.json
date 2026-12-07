@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "6.27",
-  "apkUrl": "https://github.com/isaitduran8-star/GitHub.managerProCompany/releases/download/6.27/GitHubManagerPro-6.27.apk",
-  "sha256": "69aed153ceaaff48e6a8c3d96ba0ce87c25449520af75d390db113374be23a71",
-  "notes": "Monitor de compilación en GitHub Actions con barra de progreso aproximado según trabajos terminados, botón para solicitar cancelación y opción para seguir en segundo plano. Al finalizar, muestra compilación exitosa o el error/conclusión y el trabajo/paso fallido; ofrece abrir logs/ejecución e ir a la rama. Si hay artefactos, permite descargarlos como ZIP desde el diálogo y la notificación; el workflow debe publicar el APK como artefacto para poder descargarlo. El monitor continúa con notificación; permite ese permiso para recibir el aviso. Incluye también el asistente de compilación y el límite de 500 MB para adjuntos de lanzamientos de la 6.26."
+  "versionCode": 79,
+  "versionName": "6.28",
+  "apkUrl": "https://github.com/isaitduran8-star/GitHub.managerProCompany/releases/download/6.28/GitHubManagerPro-6.28.apk",
+  "sha256": "dad19b9650fa330bdab2e4ea3db1127956c8085161403aa92c956b6de02737c8",
+  "notes": "Corrección de la 6.27: el monitor de compilaciones en segundo plano ahora puede leer el token activo cifrado que la app sincroniza en un archivo privado compartido con los servicios. También se corrigió la lectura para la descarga de artefactos desde la notificación. La credencial permanece cifrada con Android Keystore; no se pasa en texto plano ni por Intent. Conserva el monitor Actions de 6.27 (progreso aproximado, cancelar, seguir en segundo plano, resultado, error y descarga de artefactos), el asistente de compilación y el límite de 500 MB para adjuntos de lanzamientos."
 }
